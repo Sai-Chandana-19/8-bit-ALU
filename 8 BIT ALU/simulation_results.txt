@@ -1,0 +1,40 @@
+================================================
+8-BIT ALU SIMULATION RESULTS
+================================================
+
+OPERATION    A     B     EXPECTED    ACTUAL    RESULT
+-------------------------------------------------------
+
+ADD          25    10    35          35        PASS
+
+ADD          FF    01    00          00        PASS
+Carry = 1
+
+SUB          30    10    20          20        PASS
+
+AND          F0    0F    00          00        PASS
+
+OR           F0    0F    FF          FF        PASS
+
+XOR          AA    FF    55          55        PASS
+
+NOT          AA    --    55          55        PASS
+
+INC          0F    --    10          10        PASS
+
+INC          FF    --    00          00        PASS
+Carry = 1
+
+DEC          10    --    0F          0F        PASS
+
+
+================================================
+FINAL RESULT
+================================================
+
+ALL TEST CASES PASSED
+
+Total Test Cases: 10
+Failed Test Cases: 0
+
+================================================
